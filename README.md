@@ -2,6 +2,20 @@
 
 Sistema web para registrar e acompanhar denúncias ambientais.
 
+![Página inicial do EcoDenúncia](docs/imagens/inicio.png)
+
+## Telas
+
+**Painel da fiscalização**, com mapa, busca e filtros:
+
+![Painel da fiscalização com as denúncias no mapa](docs/imagens/painel.png)
+
+**No celular**, registro e acompanhamento da denúncia:
+
+| Nova denúncia | Andamento |
+|---|---|
+| <img src="docs/imagens/denunciar.png" alt="Primeira etapa da denúncia: escolha do tipo" width="300"> | <img src="docs/imagens/andamento.png" alt="Detalhes de uma denúncia de queimada recebida" width="300"> |
+
 ## Descrição
 
 O cidadão marca o local no mapa, descreve o que viu, envia fotos e recebe um número de
