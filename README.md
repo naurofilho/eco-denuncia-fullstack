@@ -88,3 +88,7 @@ fotos no Cloudflare R2, siga o [`DEPLOY.md`](DEPLOY.md).
 
 Mais detalhes em [`backend/README.md`](backend/README.md) (endpoints, regras de acesso, publicação)
 e em [`frontend/README.md`](frontend/README.md) (telas e estrutura).
+
+## Licença
+
+Distribuído sob a licença [MIT](LICENSE).
