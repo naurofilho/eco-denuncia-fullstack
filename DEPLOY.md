@@ -1,5 +1,9 @@
 # Publicar o EcoDenúncia (demonstração gratuita)
 
+> **Só o visual, sem backend:** o workflow [`pages.yml`](.github/workflows/pages.yml) publica o frontend em
+> modo de demonstração no GitHub Pages a cada mudança em `frontend/` na `main`. Ative uma vez em
+> **Settings > Pages > Source > GitHub Actions**. O passo a passo abaixo é para o site completo.
+
 O site fica em três serviços, todos com plano gratuito:
 
 | Parte | Serviço | O que guarda |

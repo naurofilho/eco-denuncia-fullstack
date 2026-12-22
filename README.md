@@ -2,6 +2,9 @@
 
 Sistema web para registrar e acompanhar denúncias ambientais.
 
+**[Testar a demonstração](https://naurofilho.github.io/eco-denuncia-fullstack/)**: roda só no navegador, com
+dados de exemplo. As contas de teste aparecem na tela de login.
+
 ![Página inicial do EcoDenúncia](docs/imagens/inicio.png)
 
 ## Telas
