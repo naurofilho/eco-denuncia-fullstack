@@ -86,7 +86,10 @@ export default function Layout() {
             Militar). Este site não faz atendimento de emergência.
           </p>
           {MODO_DEMO && (
-            <p className="rodape-demo">Modo de demonstração: os dados ficam salvos só neste navegador.</p>
+            <p className="rodape-demo">
+              Modo de demonstração: nenhuma denúncia é enviada a órgãos públicos. Os dados ficam salvos só neste
+              navegador.
+            </p>
           )}
           {SITE_DEMO && (
             <p className="rodape-demo">
