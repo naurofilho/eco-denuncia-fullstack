@@ -1,7 +1,7 @@
 # EcoDenúncia
 
 Sistema web para registrar e acompanhar denúncias ambientais. Trabalho de conclusão (TCC) da minha
-pós-graduação em desenvolvimento full stack.
+pós-graduação em desenvolvimento full stack na PUCRS.
 
 **[Testar a demonstração](https://naurofilho.github.io/eco-denuncia-fullstack/)**: roda só no navegador, com
 dados de exemplo. As contas de teste aparecem na tela de login.
