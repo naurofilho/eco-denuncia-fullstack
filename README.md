@@ -1,5 +1,7 @@
 # EcoDenúncia
 
+[![Testes](https://github.com/naurofilho/eco-denuncia-fullstack/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/naurofilho/eco-denuncia-fullstack/actions/workflows/tests.yml)
+
 Sistema web para registrar e acompanhar denúncias ambientais. Trabalho de conclusão (TCC) da minha
 pós-graduação em desenvolvimento full stack na PUCRS.
 
@@ -98,6 +100,8 @@ demonstração, com os dados guardados no navegador.
 cd backend
 python manage.py test
 ```
+
+O GitHub Actions roda esses testes e compila o frontend a cada pull request e a cada mudança no `main`.
 
 ## Publicar
 
