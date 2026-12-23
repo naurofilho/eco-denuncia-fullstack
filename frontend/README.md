@@ -4,7 +4,7 @@ Interface em React + Vite para registrar denúncias ambientais e acompanhar o an
 
 ## Como rodar
 
-Requer Node.js 18 ou mais recente.
+Requer Node.js 20 ou mais recente.
 
 ```bash
 cd frontend

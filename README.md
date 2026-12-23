@@ -74,7 +74,7 @@ python manage.py popular_demo   # contas e denúncias de teste
 python manage.py runserver
 ```
 
-**2. Frontend** (Node.js 18+). Crie o arquivo `frontend/.env` com esta linha:
+**2. Frontend** (Node.js 20+). Crie o arquivo `frontend/.env` com esta linha:
 
 ```
 VITE_API_URL=http://localhost:8000/api
